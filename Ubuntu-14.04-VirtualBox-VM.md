@@ -48,7 +48,7 @@ This is a guide to setting up Caffe in a 14.04 virtual machine with CUDA 6.5 and
 * Create a `Makefile.config` from the example:
   * `cp Makefile.config.example Makefile.config`
   * `nano Makefile.config`
-    * Uncomment the line `# CPU_ONLY := 1`  (In a virtual machine we do not have access to the the GPU)
+    * Uncomment the line `# CPU_ONLY := 1`  (In a virtual machine we do not have access to the GPU)
     * Under `PYTHON_INCLUDE`, replace `/usr/lib/python2.7/dist-packages/numpy/core/include` with `/usr/local/lib/python2.7/dist-packages/numpy/core/include` (i.e. add `/local`)
 * Compile Caffe:
   * `make pycaffe`
