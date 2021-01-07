@@ -1,4 +1,3 @@
-0
 
 I had the same problem but then came across this page: https://blenderartists.org/t/makefile-160-recipe-for-target-all-failed/682149
 
