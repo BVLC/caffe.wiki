@@ -3,7 +3,8 @@ This page attempts to collect a list of commonly encountered build issues and pr
 ### Needed dependencies:
 
 ```sh
-sudo apt-get install libboost-all-dev libhdf5-dev liblmdb-dev libleveldb-dev libsnappy-dev libatlas-base-dev
+sudo apt-get install libboost-all-dev libhdf5-dev liblmdb-dev libleveldb-dev libsnappy-dev libatlas-base-dev  libgflags-dev
+
 ```
 
 
