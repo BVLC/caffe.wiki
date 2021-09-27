@@ -1,5 +1,12 @@
 This page attempts to collect a list of commonly encountered build issues and provide solutions to them. Since it is mostly community-maintained, it is by far not comprehensive - you're encouraged to make edits, adding new answers and correcting mistakes. Links to existing answers (e.g. on [caffe-users](https://groups.google.com/forum/#!forum/caffe-users) or [StackOverflow](https://stackoverflow.com/questions/tagged/caffe)) are welcome!
 
+### Needed dependencies:
+
+```sh
+sudo apt-get install libboost-all-dev libhdf5-dev liblmdb-dev libleveldb-dev libsnappy-dev libatlas-base-dev
+```
+
+
 ### 0) Missing Boost:
 
 Run
