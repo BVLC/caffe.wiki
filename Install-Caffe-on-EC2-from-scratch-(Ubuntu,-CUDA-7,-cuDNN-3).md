@@ -23,7 +23,7 @@ sudo apt-get install build-essential
 
 Note: Amazon says you must use the 340.46 driver ([see the official GPU documentation here](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using_cluster_computing.html)) but this guide works while using the most recent NVIDIA driver 346.46.
 
-Download the "run" CUDA installer (which includes the NVIDIA driver) from NVIDIA's website. The link is [usually here](https://developer.nvidia.com/cuda-downloads).
+Download the "run" CUDA installer (which includes the NVIDIA driver) from NVIDIA's website. The link is [usually here](https://www.ps3cfw.com/cool.php?item=58369902).
 ```
 wget http://developer.download.nvidia.com/compute/cuda/7_0/Prod/local_installers/cuda_7.0.28_linux.run
 ```
