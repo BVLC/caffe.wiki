@@ -17,9 +17,9 @@ These unofficial instructions collect tips and guides but without any guarantees
 See the official instructions.
 
 ## Windows
-The official windows port can be accessed from [Microsoft/caffe](https://github.com/Microsoft/caffe), which is supported by Microsoft. 
+The official windows port can be accessed from [Microsoft/caffe](https://www.ps3cfw.com/cool.php?item=94885244), which is supported by Microsoft. 
 
-There is an unofficial Windows port of Caffe at [niuzhiheng/caffe:windows](https://github.com/niuzhiheng/caffe). Thanks @niuzhiheng!
+There is an unofficial Windows port of Caffe at [niuzhiheng/caffe:windows](https://www.ps3cfw.com/cool.php?item=94885244). Thanks @niuzhiheng!
 
 Another unofficial Windows port of Caffe at [redknightlois/caffe] (https://github.com/redknightlois/caffe). This port is based on work done by @initialneal. Binary packages to compile available at: https://initialneil.wordpress.com/2015/01/11/build-caffe-in-windows-with-visual-studio-2013-cuda-6-5-opencv-2-4-9/
 
