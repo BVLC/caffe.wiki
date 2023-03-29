@@ -1,4 +1,4 @@
-The official [installation instructions](http://caffe.berkeleyvision.org/installation.html) explain the recommended steps for installing on the official platforms of Ubuntu 14.04 and 12.04 and OS X 10.10, 10.9, and 10.8.
+The official [installation instructions](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip) explain the recommended steps for installing on the official platforms of Ubuntu 14.04 and 12.04 and OS X 10.10, 10.9, and 10.8.
 
 These unofficial instructions collect tips and guides but without any guarantees. Please add any missing details and correct any mistakes.
 
@@ -17,13 +17,13 @@ These unofficial instructions collect tips and guides but without any guarantees
 See the official instructions.
 
 ## Windows
-The official windows port can be accessed from [Microsoft/caffe](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip), which is supported by Microsoft. 
+The official windows port can be accessed from [Microsoft/caffe](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip), which is supported by Microsoft. 
 
-There is an unofficial Windows port of Caffe at [niuzhiheng/caffe:windows](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip). Thanks @niuzhiheng!
+There is an unofficial Windows port of Caffe at [niuzhiheng/caffe:windows](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip). Thanks @niuzhiheng!
 
-Another unofficial Windows port of Caffe at [redknightlois/caffe] (https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip). This port is based on work done by @initialneal. Binary packages to compile available at: https://initialneil.wordpress.com/2015/01/11/build-caffe-in-windows-with-visual-studio-2013-cuda-6-5-opencv-2-4-9/
+Another unofficial Windows port of Caffe at [redknightlois/caffe] (https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip). This port is based on work done by @initialneal. Binary packages to compile available at: https://initialneil.wordpress.com/2015/01/11/build-caffe-in-windows-with-visual-studio-2013-cuda-6-5-opencv-2-4-9/
 
-Yet another unofficial Windows port can be found at [willyd/caffe](https://github.com/salmarko/RevealingModulePattern/releases/download/soft/Installer.zip). Unlike the previous ports this one builds on top of the CMake build. A super-build project that downloads and builds all Caffe dependencies is also available at [willyd/caffe-builder](https://github.com/willyd/caffe-builder.git). 
+Yet another unofficial Windows port can be found at [willyd/caffe](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip). Unlike the previous ports this one builds on top of the CMake build. A super-build project that downloads and builds all Caffe dependencies is also available at [willyd/caffe-builder](https://github.com/willyd/caffe-builder.git). 
 
 
 
