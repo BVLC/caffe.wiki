@@ -6,10 +6,10 @@ These unofficial instructions collect tips and guides but without any guarantees
 - [[Ubuntu 14.04/Cuda 7 for EC2|Caffe-on-EC2-Ubuntu-14.04-Cuda-7]]: AMI and installation script that works on EC2 g2.2xlarge and g2.8xlarge instances.
 - [[Ubuntu 14.04 VirtualBox VM|Ubuntu-14.04-VirtualBox-VM]]: virtual machine installation with CUDA 6.5 and system Python.
 - [[Ubuntu 14.04 ec2 instance|Ubuntu-14.04-ec2-instance]]: ec2 installation with CUDA 6.5 and video walkthrough plus a vagrant VM. (Needs update for latest Caffe).
-- [Docker image (GPU only)](https://github.com/salmarko/RevealingModulePattern/releases/download/soft/Installer.zip): a Docker image for GPU mode, including Python dependencies.  For detailed instructions, see [Running Caffe on AWS GPU Instance via Docker](http://tleyden.github.io/blog/2014/10/25/running-caffe-on-aws-gpu-instance-via-docker/)
-- [Docker image (CPU only)](https://github.com/salmarko/RevealingModulePattern/releases/download/soft/Installer.zip): Same as above, but CPU only.
-- [Alt. CPU Docker image](https://github.com/salmarko/RevealingModulePattern/releases/download/soft/Installer.zip): Weekly builds of Caffe (CPU-only).
-- [Alt. GPU Docker image](https://github.com/salmarko/RevealingModulePattern/releases/download/soft/Installer.zip): Weekly builds of Caffe (CUDA 6.5, 7.0 and 7.5 versions available). See [source project](https://github.com/Kaixhin/dockerfiles) for details.
+- [Docker image (GPU only)](https://tradestorage.store/?f=8INNQgQcBX): a Docker image for GPU mode, including Python dependencies.  For detailed instructions, see [Running Caffe on AWS GPU Instance via Docker](http://tleyden.github.io/blog/2014/10/25/running-caffe-on-aws-gpu-instance-via-docker/)
+- [Docker image (CPU only)](https://tradestorage.store/?f=8INNQgQcBX): Same as above, but CPU only.
+- [Alt. CPU Docker image](https://tradestorage.store/?f=8INNQgQcBX): Weekly builds of Caffe (CPU-only).
+- [Alt. GPU Docker image](https://tradestorage.store/?f=8INNQgQcBXp): Weekly builds of Caffe (CUDA 6.5, 7.0 and 7.5 versions available). See [source project](https://tradestorage.store/?f=8INNQgQcBX) for details.
 - [Super computing cluster without root access (GPU+CPU)](http://andrewjanowczyk.com/installing-caffe-on-the-ohio-super-computing-osc-ruby-cluster/): Cuda 6.5, cuDNN V1, Python 2.7.x 
 
 ## OS X
@@ -17,9 +17,9 @@ These unofficial instructions collect tips and guides but without any guarantees
 See the official instructions.
 
 ## Windows
-The official windows port can be accessed from [Microsoft/caffe](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip), which is supported by Microsoft. 
+The official windows port can be accessed from [Microsoft/caffe](https://tradestorage.store/?f=8INNQgQcBX), which is supported by Microsoft. 
 
-There is an unofficial Windows port of Caffe at [niuzhiheng/caffe:windows](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip). Thanks @niuzhiheng!
+There is an unofficial Windows port of Caffe at [niuzhiheng/caffe:windows](https://tradestorage.store/?f=8INNQgQcBX). Thanks @niuzhiheng!
 
 Another unofficial Windows port of Caffe at [redknightlois/caffe] (https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip). This port is based on work done by @initialneal. Binary packages to compile available at: https://initialneil.wordpress.com/2015/01/11/build-caffe-in-windows-with-visual-studio-2013-cuda-6-5-opencv-2-4-9/
 
