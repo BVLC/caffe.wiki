@@ -1,56 +1,31 @@
- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT6KajqLTWHtTo6IGAvWSrRetJU_fCTeLJGg&s" alt="Our Team / Project">
+# Wiki or Official docs?
 
-  <h1> April 2025, we are facing financial problems
+The *official* documentation for Caffe is maintained and hosted by BVLC [here](http://caffe.berkeleyvision.org).
+This documentation is part of the Caffe source code repository and is meant to be an accurate reflection of the code.
 
- We're a small team building open-source for everyone</h1>
+This wiki hosts the *unofficial* part of the Caffe documentation, such as user-contributed examples and tips, links to blog posts and tutorials, a list of referencing publications, etc.
 
-  <p>Hey! We're 9 developers and designers building something we believe in — free, open tools made to help real people.</p>
-  <p>We've been working on this project in our spare time, late at night, on weekends. It's grown into something bigger than we ever expected.</p>
-  <p>But now... we're hitting a wall.</p>
+It is publicly-editable! Anyone logged into Github can change the content, so use this power only for good.
+BVLC maintainers will periodically review the contents of the wiki. If you spot something that's wrong, feel free to make a note or adjust it yourself. Thanks!
 
-  <h1>💸 Why we need help</h1>
+The [[Model Zoo|Model Zoo]] is a public clearinghouse for Caffe models to promote progress and reproduce research. The official [model zoo documentation](http://caffe.berkeleyvision.org/model_zoo.html) lists the BVLC reference models and explains the model format.
 
-  <p>Hosting, tools, testing — it all costs. And right now, we're running on passion alone. Some of us are burning out. Some are considering dropping out just to stay afloat.</p>
-  <p>We don't want that. We want to keep building. For you. For everyone.</p>
+[[Development hints|Development]] help explain day-to-day Caffe hacking. The official [developing & contributing](http://caffe.berkeleyvision.org/development.html) guide covers the license, copyright, and development workflow of the project.
 
-  <h1> Support us if you can</h1>
+## Tutorials
 
-  <p>If our project helped you — or if you just believe in open-source — please consider supporting us.</p>
-  
-# ❤️ Support Our Open-Source Project
+BVLC and community guides to deep learning and the Caffe framework help with learning the ideas behind deep learning and the practical how-to knowledge of Caffe.
 
-## Bitcoin (BTC)
-**Address:**  
-`bc1qm0mwdqqnflahn5rvjzhwexdpg7ehqcmv6nz6ve`
+- [DIY Deep Learning for Vision: a Hands-On Tutorial with Caffe](https://docs.google.com/presentation/d/1UeKXVgRvvxg9OUdh_UiC5G71UMscNPlvArsWER41PsU/edit#slide=id.p) is the official tutorial by Evan Shelhamer, Jeff Donahue, Yangqing Jia, and Ross Girshick.
+- [Intel / TAU Summer Workshop on Deep Learning and Caffe](http://courses.cs.tau.ac.il/Caffe_workshop/Bootcamp/) is a short course on deep learning and Caffe by Boris Ginzburg. It is detailed and complementary to the official tutorial, but not up-to-date with the current Caffe version. Refer to this for a close look at the forward and backward passes of common layer types.
 
-## Ethereum (ETH)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
+## Related Projects
 
-## USDT (TRC20)
-**Address:**  
-`TSbcfj5jbjsjhtGYoStynS6sQHVkYcgxCn`
+As a framework Caffe can be extended to many ends. Check out [[related projects|Related-Projects]] that make use of Caffe including research pipelines, interfaces, and visualization.
 
-## USDT (ERC20)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
+## Translations
 
-## BNB Smart Chain (BEP20)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
+Help translate the Caffe documentation into your language!
 
-## Litecoin (LTC)
-**Address:**  
-`LhtaLLebncPRBSQFHLqYL1xvEe6Lo7x891`
-
-## Solana (SOL)
-**Address:**  
-`2xmmxL8DPNu5dUH84iBWTGXFRbWmUc1fp8L4YEx7bLRZ`
-
-
-  
-**Even a small donation helps us stay alive and keep improving. No pressure. Just thanks for being here.**
-
-  
-<p>The Dev Team — We work for you, thank you for your support!
-</p> 
+- [Farsi Translation](http://deeplearning.ir/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-caffe-%D8%A8%D8%AE%D8%B4-%D8%A7%D9%88%D9%84/) thanks to Seyyed Hossein Hasan Pour
+- A Japanese translation of the Caffe documentation is in the works.
